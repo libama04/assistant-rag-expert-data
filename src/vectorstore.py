@@ -8,8 +8,8 @@ from langchain_community.vectorstores import Chroma
 DATA_PATH = "./data"
 CHROMA_PATH = "./chroma_db"
 
-print("🔄 Étape 1 : Chargement et découpage des PDF...")
-# On récupère la logique d'ingestion d'hier
+print(" Étape 1 : Chargement et découpage des PDF...")
+# On récupère la logique d'ingestion 
 loader = PyPDFDirectoryLoader(DATA_PATH)
 raw_documents = loader.load()
 
@@ -30,5 +30,5 @@ db = Chroma.from_documents(
     persist_directory=CHROMA_PATH
 )
 
-print(f"🎉 Succès ! Ta base de données vectorielle a été créée dans '{CHROMA_PATH}'")
-print("Ton assistant a officiellement ses premiers souvenirs mathématiques.")
+print(f" Succès ! La base de données vectorielle a été créée dans '{CHROMA_PATH}'")
+print("l'assistant a officiellement ses premiers souvenirs mathématiques.")
